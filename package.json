@@ -1,0 +1,20 @@
+{
+  "name": "leonidasweb",
+  "version": "1.0.0",
+  "description": "LeonidasWeb - Profesyonel Web Tasarım Ajansı",
+  "scripts": {
+    "build": "node build.js",
+    "minify:css": "node build.js --css-only",
+    "minify:js": "node build.js --js-only",
+    "compress:images": "node compress-images.js"
+  },
+  "devDependencies": {
+    "cssnano": "^7.0.6",
+    "postcss": "^8.4.47",
+    "sharp": "^0.33.5",
+    "terser": "^5.36.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
